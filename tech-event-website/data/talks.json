@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Dr. Evelyn Reed"],
+    "category": ["AI", "Machine Learning"],
+    "duration": 60,
+    "description": "A deep dive into the future of AI and its impact on society."
+  },
+  {
+    "title": "Building Scalable Web Applications with Node.js",
+    "speakers": ["John Doe", "Jane Smith"],
+    "category": ["Web Development", "Node.js"],
+    "duration": 60,
+    "description": "Learn how to build robust and scalable web applications using Node.js."
+  },
+  {
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Alex Williams"],
+    "category": ["Cybersecurity"],
+    "duration": 60,
+    "description": "An overview of the latest trends and challenges in cybersecurity."
+  },
+  {
+    "title": "The Power of Big Data",
+    "speakers": ["Dr. Michael Chen"],
+    "category": ["Big Data", "Data Science"],
+    "duration": 60,
+    "description": "Exploring the potential of big data and how to harness it for business intelligence."
+  },
+  {
+    "title": "Introduction to Quantum Computing",
+    "speakers": ["Professor Emily Carter"],
+    "category": ["Quantum Computing", "Physics"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to the mind-bending world of quantum computing."
+  },
+  {
+    "title": "Frontend Development with Modern JavaScript",
+    "speakers": ["Sarah Johnson", "David Lee"],
+    "category": ["Web Development", "JavaScript"],
+    "duration": 60,
+    "description": "A look at the latest features and best practices in modern JavaScript development."
+  }
+]

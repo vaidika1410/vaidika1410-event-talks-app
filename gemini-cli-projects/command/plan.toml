@@ -1,0 +1,20 @@
+{
+  "theme": "Default",
+  "selectedAuthType": "oauth-personal",
+  "mcpServers": {
+       "github": {
+            "httpUrl": "https://api.githubcopilot.com/mcp/",
+            "headers": {
+                "Authorization": "GITHUB_PAT"
+            },
+            "timeout": 5000
+       },
+       "myServer": {
+            "httpUrl": "https://api.githubcopilot.com/mcp/",
+            "headers": {
+                "Authorization": "Bearer YOUR_TOKEN"
+            },
+            "timeout": 5000
+       }
+  }
+}

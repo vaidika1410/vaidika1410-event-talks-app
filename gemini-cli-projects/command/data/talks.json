@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of JavaScript: Trends and Predictions",
+    "speakers": ["Alice Johnson"],
+    "category": ["JavaScript", "Frontend", "Future"],
+    "description": "A deep dive into the latest ECMAScript proposals, upcoming features in major frameworks, and predictions for the future of web development."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js and GraphQL",
+    "speakers": ["Bob Williams", "Charlie Brown"],
+    "category": ["Node.js", "API", "GraphQL"],
+    "description": "Learn how to design and build robust, scalable, and efficient APIs using Node.js and GraphQL, with a focus on performance and best practices."
+  },
+  {
+    "title": "State Management in Modern Web Apps",
+    "speakers": ["Diana Prince"],
+    "category": ["Frontend", "State Management", "React"],
+    "description": "An overview of different state management patterns and libraries in modern web applications, with a focus on React's Context API and Redux."
+  },
+  {
+    "title": "Cybersecurity in the Age of AI",
+    "speakers": ["Eve Adams"],
+    "category": ["Cybersecurity", "AI", "Ethics"],
+    "description": "This talk explores the new cybersecurity challenges and opportunities presented by the rise of artificial intelligence, and discusses the ethical implications."
+  },
+  {
+    "title": "A Practical Guide to Containerization with Docker",
+    "speakers": ["Frank Miller"],
+    "category": ["DevOps", "Docker", "Containers"],
+    "description": "A hands-on guide to containerizing your applications with Docker, from development to production. Learn how to build, ship, and run distributed applications."
+  },
+  {
+    "title": "The Art of UI/UX Design for Developers",
+    "speakers": ["Grace Lee", "Henry Scott"],
+    "category": ["UI", "UX", "Design"],
+    "description": "This talk is for developers who want to improve their design skills. Learn the fundamentals of UI/UX design and how to create beautiful and intuitive user interfaces."
+  }
+]

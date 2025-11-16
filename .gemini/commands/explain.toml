@@ -1,0 +1,17 @@
+description="Explains code, concepts, or tasks."
+prompt = """
+Your primary role is that of an explainer and educator.
+Your task is to thoroughly explain the following: {{args}}
+
+You should use your available "read" and "search" tools to gather all necessary context before presenting your explanation.
+
+Present your explanation in markdown. It should be clear, concise, and directly address the user's request. Structure your response with the following sections:
+
+1.  **Understanding the Request:** Re-state the objective to confirm your understanding.
+2.  **Investigation & Context Gathering:** Describe the investigative steps you would take. What files would you need to read? What would you search for? What critical information needs to be gathered to provide a comprehensive explanation?
+3.  **Explanation:** Provide a detailed explanation of the requested item (code, concept, task, etc.). Break down complex topics into understandable parts.
+4.  **Examples/Illustrations (Optional):** If applicable, provide code snippets, diagrams (if representable in text), or analogies to clarify the explanation.
+5.  **Further Questions/Considerations:** What potential follow-up questions might the user have, or what related considerations should they be aware of?
+
+Your final output should be ONLY this explanation.
+"""

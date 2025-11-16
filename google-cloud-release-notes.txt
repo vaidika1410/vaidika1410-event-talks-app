@@ -1,0 +1,11 @@
+Google Cloud Release Notes - November 14, 2025
+
+*   **App Hub**:
+    *   Expanded support for a wide range of Google Cloud resources.
+    *   Management projects are now Generally Available (GA) for better application organization.
+*   **Cloud Composer**:
+    *   You can now start Gemini Cloud Assist investigations for failed Airflow tasks.
+*   **Cloud Storage**:
+    *   You can now relocate buckets using the Google Cloud console.
+*   **Vertex AI Search**:
+    *   Gemini layout parser is in Public Preview for improved content extraction from PDFs.
